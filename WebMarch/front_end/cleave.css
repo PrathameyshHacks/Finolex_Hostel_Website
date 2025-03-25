@@ -1,0 +1,281 @@
+* {
+
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    position:relative;
+    
+  
+}
+
+
+.wrapper {
+
+    position: relative;
+    color:rgb(0, 0, 0);
+    width: 500px;
+    height: 450px;
+    top: 150px;
+    border: 2px solid rgb(2, 225, 254);
+    border-radius: 20px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 0px;
+}
+
+.wrapper.login {
+
+    position: relative;
+
+}
+
+
+
+.login h1 {
+
+    position: absolute;
+    text-align: center;
+    top: 30px;
+    left: 190px;
+    font-size: 50px;
+    font-weight: normal;
+
+}
+
+
+
+
+.ip_box {
+
+    position: relative;
+    left: -20px;
+    width: 380px;
+    height: 50px;
+    margin: 30px 0;
+}
+
+
+
+
+
+.ip_box label {
+
+    font-size: 20px;
+    position:absolute;
+    margin-top: -5px;
+
+    font-weight: 500;
+
+}
+
+
+
+.ip_box input {
+
+
+    width: 100%;
+    padding: 13px;
+    height: 10px;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: normal;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-top: 30px;
+    
+}
+.ip_bt input{
+
+    position: relative;
+    left: 30px;
+    width: 50px;
+    display:inline;
+}
+
+.ck_bt {
+
+    position: relative;
+    top: 10px;
+    margin-left: 50px;
+}
+
+.btn {
+  
+    position: relative;
+    font-size: 18px;
+    font-weight: 520;
+    left: 95px;
+    width: 65px;
+    height: 22px;
+}
+
+
+.ck_bt a {
+
+    position: relative;
+    color: black;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 500;
+    top: 15px;
+    margin-left: 65px;
+}
+
+.regs {
+
+    color: black;
+    position: relative;
+    top: 25px;
+    margin-left: 55px;
+}
+
+.regs p {
+
+    position: relative;
+    font-size: 17px;
+    top: 30px;
+    margin-left: 40px;
+}
+
+.regs a {
+
+    color: black;
+    position: relative;
+    font-size: 17px;
+    margin-left: 40px;
+    text-decoration: none;
+
+}
+
+#forEmIn {
+
+    top: 10px;
+    left: 50px;
+} 
+
+#OkBt {
+
+    position: absolute;
+    top: 45px;
+    left: 160px;
+    width: 50px;
+}
+
+/* admin login & signup design */
+
+.wrapperAd {
+
+    position: fixed;
+    color:rgb(0, 0, 0);
+    width: 500px;
+    height: 450px;
+    top: 150px;
+    border: 2px solid rgb(2, 225, 254);
+    border-radius: 20px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 0px;
+}
+
+.loginAd h1 {
+
+    position: absolute;
+    left: 40px;
+    font-size: 45px;
+    top: 30px;
+    left: 80px;
+    padding-left: 40px;
+}
+
+@media (max-width: 480px) {  /* Mobile Screens */
+    body {
+        flex-direction: column; 
+        padding: 10px;
+        position: relative;
+    }
+
+    .wrapper ,.wrapperAd{
+        position: relative;
+        width: 95%;  /* Make the wrapper take full width on mobile */
+        height: 400px; /* Allow height to adjust dynamically */
+        top: 100px;
+        padding: 15px;
+    }
+
+    .login h1 {
+        font-size: 30px;
+        top: 30px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+
+    .loginAd h1 {
+        font-size: 25px;
+        top: 30px;
+        left: 50px;
+    }
+
+
+    .ip_box {
+        width: 300px;
+
+        left: 10px;
+    }
+
+    .ip_box input {
+        font-size: 16px;
+        padding: 10px;
+        left: 10px;
+        height: 25px;
+        width: 270px;
+    }
+
+    .btn {
+        position: absolute;
+        width: 60px; /* Make button full width */
+        height: 22px;
+        font-size: 15px;
+        left: 70px;
+        text-align: center;
+        display: block;
+        margin-top: -5px;
+    }
+
+    .ck_bt a {
+
+        position: relative;
+        color: black;
+        text-decoration: none;
+        font-size: 15px;
+        top: 15px;
+        margin-left: 35px;
+    }
+
+    .regs p {
+
+        position: relative;
+        font-size: 15px;
+        top: 18px;
+        margin-left: 10px;
+    }
+    
+    .regs a {
+    
+        color: black;
+        position: relative;
+        font-size: 15px;
+        margin-left: 56px;
+        text-decoration: none;
+    
+    }
+}

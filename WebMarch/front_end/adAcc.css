@@ -1,0 +1,445 @@
+* {
+
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height: 105vh;
+
+}
+
+
+b{
+ 
+    font-size: 50px;   
+}
+
+
+header{
+
+    position: relative;
+    top: -400px;
+    left: 0;
+    color: rgb(0, 0, 0);
+    background-color: rgb(2, 242, 255);   
+    height: 90px;
+    width: 100%;
+    padding :20px 100px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.mybus a {
+
+    position: relative;
+    color:rgb(0, 0, 0);
+    text-decoration: none;
+    margin-left: 40px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+.slidermobile {
+
+    display: none;
+}
+
+
+.wrapperAcc {
+
+    position:absolute;
+    color:white;
+    width: 600px;
+    height: 500px;
+    top: 150px;
+    background: transparent;
+    background-color: rgb(203, 243, 245);
+    border: 3px solid rgb(88, 171, 249);
+    border-radius: 20px;
+    padding-top: 40px;
+    padding-left: 50px;
+}
+
+
+.wrapperAcc .hd input {
+
+    left: 150px;
+}
+
+#ActHd {
+
+    padding-left: 120px;
+
+}
+
+
+.hd h1{
+
+    position:relative;
+    top: -10px;
+    color: black;
+    display:block;
+    align-items: flex-start;
+    font-size: 35px;
+    padding-left: 180px;
+    left: 50px;
+
+}
+
+
+.ip_box {
+
+    position: relative;
+    width: 420px;
+    height: 60px;
+    padding-top: 30px;
+    padding-left: 50px;
+
+}
+
+.ip_box label {
+
+    display: grid;
+    color: black;
+    font-size: 20px;
+    position:absolute;
+    top: 40%;
+    font-weight: 500;
+    padding-left: 0px;
+    padding-top: 6px;
+    
+}
+
+.ip_box input ,select {
+
+    position: relative;
+    left: 175px;
+    padding-left: 5px;
+    width: 250px;
+    height: 23px;
+
+}
+
+.SB button {
+
+    position: relative;
+    top: 30px;
+    left: 250px;
+    height: 22px;
+    width: 90px;
+    font-size: 18px;
+    
+}
+
+
+
+
+#saveBtn {
+
+    left: 210px;
+    width: 75px;
+
+}
+
+#editBtn {
+
+    left: 210px;
+    width: 75px;
+}
+
+#newPass {
+
+    position: absolute;
+    bottom: 80px;
+    left: 120px;
+    text-decoration: none;
+
+}
+
+
+#newMail {
+
+    position: absolute;
+    bottom: 80px;
+    left: 365px;
+    text-decoration: none;
+}
+
+
+footer {
+
+    position: fixed;
+    width: 100%;
+    background-color: rgb(19, 233, 244); 
+    font-size: 20px;
+    position:fixed;
+    bottom: 0; 
+    padding-bottom: 10px;
+    color: black;
+   
+}
+
+.slider-container {
+
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+    display:flex;
+    padding: 0 6rex;
+    
+}
+
+
+.slider {
+
+    display:flex;
+    justify-content: flex-start;
+    animation: slide 7s linear infinite;
+    overflow: hidden;
+    width: 100%;   
+   
+}
+
+span{
+
+    display:flex;
+    width: 100%;
+    
+}
+
+
+@keyframes slide {
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+
+/* Media Query for Mobile (Max Width: 768px) */
+@media (max-width: 768px) {
+
+    * {
+        max-width: 110%;
+        box-sizing: border-box;
+    }
+
+    body {
+        flex-direction: column;
+        align-items: center;
+        min-height: 100vh;
+        padding: 10px;
+    }
+
+    header {
+        height: 95px;
+        padding: 10px 20px;
+        flex-direction: column;
+        text-align: center;
+        top: -330px;
+        width: 110%;
+    }
+
+    b{
+ 
+        font-size: 25px;   
+    }
+
+
+    .mybus a {
+        top: 5px;
+        font-size: 11px;
+        margin-left: 10px;
+    }
+
+
+    #accHD {
+
+        height: 110px;
+        padding: 10px 20px;
+        flex-direction: column;
+        text-align: center;
+        padding-top: 35px;
+        width: 110%;
+        left: 0px;
+    }
+
+    .mybus a {
+        font-size: 14px;
+        margin-left: 10px;
+    }
+
+    /* From here wrapper starts*/
+
+    .hd {
+        position: relative;
+        font-size: 15px;
+        height: 400px;
+        text-align: center;
+        display: block;
+        padding: 0px;
+        
+    }
+
+    .hd h1 {
+        position: relative;
+        font-size: 25px;
+        left: -40px;
+        top: 0px;
+        width: 300px;
+
+    }
+
+    .wrapperAcc {
+        position: absolute;
+        width: 95%;
+        max-width: 350px;
+        padding: 15px;
+        height: 350px;
+        top: 150px;
+    }
+    .ip_box{
+
+        position: relative;
+        top: 10px;
+        height: 42px;
+    }
+
+    .ip_box label{
+        position: relative;
+        width: 120px;
+        padding-left: -10px;
+        text-align: left;
+        top: -20px;
+        font-size: 14px;
+        left: -30px;
+    }
+
+    .ip_box input ,select {
+        position: absolute;
+        width: 150px;
+        left: -100px;
+        font-size: 12px;
+        height: 18px;
+        top: 15px;
+        
+    }
+
+    .SB button {
+
+        position: relative;
+        top: 0px;
+        left: 250px;
+        height: 22px;
+        width: 90px;
+        font-size: 18px;
+        
+    }
+       
+    #saveBtn {
+    
+        position: absolute;
+        left: 130px;
+        width: 60px;
+        font-size: 15px;
+        height: 18px;
+        top: 230px;
+    
+    }
+    
+    #editBtn {
+    
+        position: absolute;
+        left: 130px;
+        width: 60px;
+        font-size: 15px;
+        height: 18px;
+        top: 230px;
+    }
+    
+    #newPass {
+    
+        position: absolute;
+        bottom: 115px;
+        left: 35px;
+        text-decoration: none;
+        font-size: 12px;
+    
+    }
+    
+    
+    #newMail {
+    
+        position: absolute;
+        bottom: 115px;
+        left: 190px;
+        text-decoration: none;
+        font-size: 12px;
+    }
+
+    /* CSS from here will same for all*/
+
+    footer {
+
+        width: 100%;
+        height: 20px;
+        background-color: rgb(19, 233, 244); 
+        font-size: 20px;
+        position:fixed;
+        bottom: 0; 
+        padding-bottom: 10px;
+        color: black;
+       
+    }
+    
+    .slider-container {
+    
+        overflow: hidden;
+        width: 100%;
+        height: 20px;
+        position: relative;
+        display:flex;
+        padding: 0 6rex;
+        display: flex;
+        
+    }
+    
+    
+    .slidermobile {
+    
+        display:flex;
+        justify-content: flex-start;
+        animation: slide 6s linear infinite;
+        overflow: hidden;
+        width: 100%;   
+        height: 30px;
+        display:flex;
+        
+       
+    }
+    
+    .slider{
+        display: none;
+    }
+
+    #mobSlide{
+    
+        font-size: 15px;
+        display:flex;
+        width: 100%;
+        height: 30px;
+        
+    }
+
+}

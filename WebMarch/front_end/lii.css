@@ -1,0 +1,773 @@
+* {
+
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height: 105vh;
+
+}
+
+
+b{
+ 
+    font-size: 50px;   
+}
+
+header{
+
+    position:fixed;
+    top: 0;
+    left: 0;
+    color: rgb(0, 0, 0);
+    background-color: rgb(2, 242, 255);   
+    height: 90px;
+    width: 100%;
+    padding :20px 100px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99;
+    
+}
+
+.mybus a {
+
+    position: relative;
+    color:rgb(0, 0, 0);
+    text-decoration: none;
+    margin-left: 40px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.wrapper {
+
+    position: fixed;
+    color:white;
+    width: 500px;
+    height: 450px;
+    background: transparent;
+    background-color: rgb(203, 243, 245);
+    border: 3px solid rgb(88, 171, 249);
+    border-radius: 20px;
+    display: grid;
+    justify-content: space-evenly;
+    
+}
+
+
+.fact h1 {
+
+    top: 20px;
+    color: black;
+    padding-left: 80px;
+    padding-top: 30px;
+}
+
+
+.adFact h1 {
+
+    top: 20px;
+    color: black;
+    padding-left: 60px;
+    padding-top: 30px;
+}
+
+
+.elemt  {
+
+    position: relative;
+    width: 300px;
+    height: 60px;
+   
+}
+
+
+.elemt  button{
+
+    position: relative;
+    top: 10px;
+    left: 10px;
+    width: 250px;
+    height: 24px;
+    
+}
+
+
+
+button{
+
+    font-size: 20px;
+    width: 100px;
+    height: 25px;
+}
+
+
+footer {
+
+    width: 100%;
+    background-color: rgb(19, 233, 244); 
+    font-size: 20px;
+    position:fixed;
+    bottom: 0; 
+    padding-bottom: 10px;
+    color: black;
+   
+}
+
+.slider-container {
+
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+    display:flex;
+    padding: 0 6rex;
+    
+}
+
+
+.slider {
+
+    display:flex;
+    justify-content: flex-start;
+    animation: slide 7s linear infinite;
+    overflow: hidden;
+    width: 100%;   
+   
+}
+
+span{
+
+    display:flex;
+    width: 100%;
+    
+}
+
+
+@keyframes slide {
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+
+/*   
+    styling of
+    desktop/index
+    page
+   
+*/
+
+
+.wrapperDes {
+
+    position:fixed;
+    color:white;
+    width: 500px;
+    height: 450px;
+    background: transparent;
+    background-color: rgb(203, 243, 245);
+    border: 3px solid rgb(88, 171, 249);
+    border-radius: 20px;
+    padding-top: 40px;
+    padding-left: 50px;
+}
+
+
+
+.hd h1{
+
+    color: black;
+    display:block;
+    align-items: flex-start;
+    padding-left: 76px;
+    padding-top: 0px;
+    top: -10px;
+    font-size: 35px;
+
+}
+
+
+.ip_box {
+
+    position: relative;
+    width: 420px;
+    height: 60px;
+    padding-top: 33px;
+    padding-left: 15px;
+
+}
+
+.ip_box label {
+
+    display: grid;
+    color: black;
+    font-size: 20px;
+    position:absolute;
+    top: 40%;
+    font-weight: 500;
+    padding-left: 9px;
+    padding-top: 9px;
+    
+}
+
+.ip_box input ,select {
+
+    position: relative;
+    left: 110px;
+    padding-left: 5px;
+    width: 250px;
+
+}
+
+.SB button {
+
+    position: relative;
+    top: 20px;
+    left: 140px;
+    height: 22px;
+    font-size: 18px;
+    
+}
+
+
+/* Styling of
+   Hostel Complain
+   Register_Page
+
+*/
+
+.wrapperHos {
+
+    position:fixed;
+    color:white;
+    width: 520px;
+    height: 480px;
+    background: transparent;
+    background-color: rgb(203, 243, 245);
+    border: 3px solid rgb(88, 171, 249);
+    border-radius: 20px;
+    padding-top: 40px;
+    padding-left: 50px;
+}
+
+
+.hc {
+
+    top: 0px;
+    position: absolute;
+    font-size: 20px;
+    left: 20px;
+    height: 460px;
+}
+ 
+.hc h1{
+
+    color: black;
+    display:block;
+    align-items: flex-start;
+    padding-left: 14px;
+    padding-top: 35px;
+    top: 10px;
+    font-size: 40px;
+
+}
+
+
+.ip_boxHc {
+
+    height: 55px;
+
+}
+
+.ip_boxHc label {
+
+    display: grid;
+    position: relative;
+    color: black;
+    width: 420px;
+    height: 70px;
+    padding-top: 35px;
+    padding-left: 70px;
+
+}
+
+.ip_boxHc input{
+
+    display: grid;
+    position: relative;
+    width: 200px;
+    top: -35px;
+    left: 180px;
+    height: 23px;
+    padding-left: 5px;
+    font-size: 14px;
+    
+}
+
+
+
+.ip_boxHcSl {
+
+    height: 40px;
+    padding-top: 20px;
+
+}
+
+
+.ip_boxHcSl label {
+
+    padding-left: 70px;
+    padding-top: 30px;
+    color: black;
+}
+
+
+.ip_boxHcSl select  {
+
+    width: 130px;
+    left: 35px;
+    height: 20px;
+
+}
+
+
+#IpDt {
+
+    width: 130px;
+}
+
+.SBhC {
+
+    position: relative;
+    height: 50px;
+    left: 110px;
+    padding-left: 85px;
+    padding-top: 26px;
+}
+
+.SBhC button {
+
+    width: 80px;
+    height: 23px;
+    padding-top: 0px;
+    padding-bottom: 2px;
+    font-size: 18px;
+}
+
+
+/* Styling of
+   Mess Complain
+   Register_Page
+
+*/
+
+.wrapperMes {
+
+    position:fixed;
+    color:white;
+    width: 520px;
+    height: 480px;
+    background: transparent;
+    background-color: rgb(203, 243, 245);
+    border: 3px solid rgb(88, 171, 249);
+    border-radius: 20px;
+    padding-top: 0px;
+    padding-left: 70px;
+}
+
+
+.mc {
+
+    top: 0px;
+    position: absolute;
+    font-size: 20px;
+    left: 20px;
+    height: 460px;
+}
+ 
+.mc h1{
+
+    color: black;
+    display:block;
+    align-items: flex-start;
+    padding-left: 24px;
+    padding-top: 15px;
+    top: 0px;
+    font-size: 40px;
+
+}
+
+
+.ip_boxMes {
+   
+    padding-top: 15px;
+    height: 55px;
+    width: 175px;
+    padding-left: 10px;
+
+}
+
+.ip_boxMes label {
+
+    display: grid;
+    position: relative;
+    color: black;
+    padding-left: 70px;
+
+}
+
+
+.ip_boxMes input{
+
+    display: grid;
+    position: relative;
+    width: 230px;
+    left: 170px;
+    top: 22px;
+    height: 23px;
+    padding-left: 5px;
+    font-size: 14px;
+    
+}
+
+
+
+.ip_boxMeSl {
+
+    height: 52px;
+    padding-top: 35px;   
+    padding-left: 10px;
+
+}
+
+
+.ip_boxMeSl label {
+
+    padding-left: 70px;
+    padding-top: 32px;
+    color: black;
+}
+
+
+.ip_boxMeSl select  {
+
+    width: 115px;
+    left: 39px;
+    top: -2px;
+
+}
+
+
+#DmS {
+
+    top: 24px;
+    width: 130px;
+}
+
+#mobSlide {
+    display: none;
+}
+
+#Ysl {
+
+    left: 59px;
+}
+
+
+.SBmC {
+
+    position: relative;
+    height: 50px;
+    left: 110px;
+    padding-left: 85px;
+    padding-top: 30px;
+}
+
+
+.SBmC button {
+
+    width: 80px;
+    height: 23px;
+    padding-top: 0px;
+    padding-bottom: 2px;
+    font-size: 18px;
+}
+
+
+/* Styling MyAcc Page */
+
+.wrapperAcc {
+
+    position:fixed;
+    color:white;
+    width: 500px;
+    height: 450px;
+    top: 160px;    
+    background: transparent;
+    background-color: rgb(203, 243, 245);
+    border: 3px solid rgb(88, 171, 249);
+    border-radius: 20px;
+    padding-top: 20px;
+    padding-left: 60px;
+}
+
+
+.wrapperAcc .hd input {
+
+    left: 120px;
+}
+
+#ActHd {
+
+    padding-left: 95px;
+
+}
+
+
+#saveBtn {
+
+    left: 160px;
+    width: 70px;
+
+}
+
+#editBtn {
+
+    left: 160px;
+    width: 70px;
+}
+
+#newPass {
+
+    position: relative;
+    top: 40px;
+    left: 20px;
+    text-decoration: none;
+
+}
+
+
+#newMail {
+
+    position: relative;
+    top: 40px;
+    left: 155px;
+    text-decoration: none;
+}
+
+
+/* Styling new PassNmail frames */
+
+.wrapperNPM {
+
+    position:fixed;
+    color:white;
+    width: 500px;
+    height: 340px;
+    background: transparent;
+    background-color: rgb(203, 243, 245);
+    border: 3px solid rgb(88, 171, 249);
+    border-radius: 20px;
+    padding-top: 40px;
+    padding-left: 40px;
+}
+
+#NPMHd {
+
+    padding-left: 70px;
+}
+
+
+.ip_boxNPM {
+   
+    padding-top: 15px;
+    height: 55px;
+    width: 175px;
+    padding-left: 10px;
+
+}
+
+.ip_boxNPM label {
+
+    display: grid;
+    position: relative;
+    color: black;
+    padding-left: 0px;
+
+}
+
+
+.ip_boxNPM input{
+
+    display: grid;
+    position: relative;
+    width: 230px;
+    left: 170px;
+    top: 20px;
+    padding: 8px;
+    height: 12px;
+    
+}
+
+#COMB {
+
+    position: relative;
+    top: 30px;
+    left: 150px;
+    width: 85px;
+
+}
+
+
+/* Styling forget frames */
+
+
+
+.forget {
+    position: fixed;
+    color: white;
+    width: 495px;
+    height: 340px;
+    background: transparent;
+    background-color: rgb(203, 243, 245);
+    border: 3px solid rgb(88, 171, 249);
+    border-radius: 20px;
+    padding-top: 40px;
+    padding-left: 40px;
+}
+
+.forget h1 {
+    font-size: 36px;
+    padding-left: 75px;
+    color: black;
+    top: 0px;
+}
+
+
+#rolSel {
+
+    left: 95px;
+    top: 22px;
+    color: black;
+    font-size: 18px;
+  
+    position:relative;
+}
+
+#role {
+
+    position: relative;
+    left: 105px;
+    top: 20px;
+    width:100px;
+}
+
+#frgT {
+    
+    font-size: 20px;
+    color: black;
+    top: 150px;
+    left: 98px;
+    position: absolute;
+    
+}
+
+#otp {
+    position: absolute;
+    top: 250px;
+    height: 20px;
+    left: 190px;
+    font-size: 16px;
+}
+
+#Frct {
+    position: absolute;
+    top: 195px;
+    right: 145px;
+    width: 210px;
+}
+
+/* Hide verify OTP and reset password forms initially */
+#verifyOtpForm,
+#resetPasswordForm {
+    display: none;
+}
+
+
+#frgT1 {
+    position: relative;
+    font-size: 20px;
+    color: black;
+    top: 60px;
+    left: 80px;
+}
+
+
+#Eotp {
+
+    position: absolute;
+    top: 195px;
+    right: 190px;
+    width: 130px;
+    padding: 5px;
+    height: 20px;
+}
+
+
+
+#frgT2 {
+    position: relative;
+    font-size: 20px;
+    color: black;
+    top: 60px;
+    left: 120px;
+}
+
+
+#Eotp2 {
+
+    position: absolute;
+    top: 195px;
+    right: 170px;
+    width: 150px;
+    padding: 5px;
+    height: 20px;
+}
+
+
+#otp1 {
+    position: absolute;
+    top: 250px;
+    height: 20px;
+    left: 190px;
+    width: 350;
+    font-size: 14px;
+}
+
+#otp2 {
+    position: absolute;
+    top: 250px;
+    height: 20px;
+    left: 190px;
+    width: 350;
+    font-size: 14px;
+}
+
+.factEnt h1{
+
+    top: 20px;
+    color: black;
+    padding-left: 30px;
+    padding-top: 30px;
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="lii.css">
+    <link rel="stylesheet" href="mobEnt.css">
+    <title>Hostel Complaint Register</title>
+</head>
+<body>
+    <header>
+        <b>Welcome to FAMT</b>
+        <div class="mybus">   
+            <a class="st" href="lii.html">Home</a>
+            <a class="st">AC-Year 2023-24</a>
+            <a>FAMT HOSTEL</a>
+            <a href="MyAcc.html">My Account</a>
+            <a href="index.html" onclick="logout()">Log Out</a>
+        </div>
+    </header>
+
+    <div class="wrapperHos">
+        <div class="hc">
+            <h1>Hostel Complaint Register</h1>
+            <form id="complaintForm">
+                <div class="ip_boxHc">
+                    <label for="user">Name</label>
+                    <input type="text" name="user" id="user" placeholder="Enter your name" required>
+                </div>
+                <div class="ip_boxHcSl">
+                    <label for="building">Building</label>
+                    <select name="opt" id="building" required>
+                        <option value="Krishna">Krishna</option>
+                        <option value="Sindhu">Sindhu</option>
+                        <option value="Sindhu">Raigad</option>
+                        <option value="Sindhu">Janjira</option>
+                        <option value="Other">Other</option>
+                    </select>                        
+                </div>
+                <div class="ip_boxHc">
+                    <label for="flat">Flat</label>
+                    <input type="text" id="flat" name="flat" placeholder="K-88-B1" required>
+                </div>
+                <div class="ip_boxHc">
+                    <label for="mobileNo">Contact No</label>
+                    <input type="tel" id="mobileNo" name="mobileNo" pattern="[0-9]{10}" placeholder="10-digit mobile number" required>
+                </div>                                
+                <div class="ip_boxHc">
+                    <label for="subject">Subject</label>
+                    <input type="text" name="subject" id="subject" placeholder="Briefly describe your issue" required>
+                </div>              
+                <div class="ip_boxHc">
+                    <label for="IpDt">Date</label>
+                    <input type="date" name="date" id="IpDt" required>
+                </div>
+                <div class="SBhC">
+                    <button type="submit">Submit</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <p id="status" style="text-align: center; font-weight: bold; margin-top: 15px;"></p> <!-- Display submission status -->
+
+    <footer style="right: 0; position: fixed;">
+        <div class="slider-container">        
+            <div class="slider">
+                <span>a project by team claws...</span>
+                <span>a project by team claws...</span>
+            </div>
+            <div class="slider slider2">
+                <span>a project by team claws...</span>
+                <span>a project by team claws...</span>
+            </div>
+            <div class="slidermobile">
+                <span id="mobSlide">a project by team claws... </span>
+            </div>
+        </div>
+    </footer>    
+
+    <script src="complaint.js"></script> <!-- Link to the JavaScript file -->
+</body>
+</html>

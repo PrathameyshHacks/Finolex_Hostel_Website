@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In</title>
+    <link rel="stylesheet" href="cleave.css">
+</head>
+<body>
+    <div class="wrapperAd">
+        <div class="loginAd">
+            <h1>Admin Login</h1>
+            <form id="loginForm">
+                <div class="ip_box">
+                    <label for="loginRegNo">Admin ID</label>
+                    <input type="text" id="logNo" name="loginRegNo" required>
+                </div>
+                <div class="ip_box">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="logPass" name="loginPassword" required>
+                </div>
+                <div class="ck_bt">
+                    <button type="submit" class="btn">Login</button><br>
+                    <a href="forget.html">Forget Password ?</a>
+                </div>
+                <div class="regs">
+                    <p>Don't have an account ? <br>
+                        <a href="adSign.html">Register</a>
+                    </p>
+                </div>
+            </form>
+        </div>           
+    </div>
+    <p id="loginStatus"></p> <!-- Display login status -->
+    <script src="adLog.js"></script> <!-- Link to the JavaScript file -->
+</body>
+</html>

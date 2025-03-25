@@ -1,0 +1,556 @@
+/* --- Mobile Responsive Styles --- */
+@media (max-width: 768px) {
+
+    * {
+        max-width: 110%;
+        box-sizing: border-box;
+    }
+    
+    body {
+        flex-direction: column;
+        align-items: center;
+        min-height: 100vh;
+        padding: 10px;
+    }
+
+    header {
+        height: 85px;
+        padding: 10px 20px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    b{
+ 
+        font-size: 25px;   
+    }
+
+
+    .mybus a {
+        top: 5px;
+        font-size: 11px;
+        margin-left: 10px;
+    }
+
+    /* Adding Style for Hostel Complains*/
+    .wrapperHos {
+        width: 90%;
+        height: auto;
+        padding: 20px;
+        position: relative;
+    }
+
+    .hc {
+        position: relative;
+        font-size: 15px;
+        height: auto;
+        text-align: center;
+    }
+
+    .hc h1 {
+        position: relative;
+        font-size: 20px;
+        left: -25px;
+        top: -20px;
+
+    }
+
+    .ip_boxHc label{
+        width: 100%;
+        padding-left: 0px;
+        text-align: left;
+        top: -20px;
+    }
+
+    .ip_boxHc input {
+        position: relative;
+        width: 165px;
+        left: 85px;
+        font-size: 12px;
+        height: 18px;
+        top: -56px;
+        
+    }
+
+    .ip_boxHcSl {
+
+        position: relative;
+        left: -80px;
+        top: -12px;
+    }
+
+    #building {
+
+        left: 21px;
+        height: 17px;
+    }
+
+    .SBhC {
+        left: -15px;
+        top: -15px;
+        padding-left: 0;
+        text-align: center;
+    }
+
+    .SBhC button {
+        width: 80px;
+        font-size: 15px;
+        height: 20px;
+    }
+
+
+    /* Adding style for Mess Complains */
+
+    .mc {
+        position: relative;
+        font-size: 15px;
+        height: auto;
+        text-align: center;
+    }
+
+    .mc h1 {
+        position: relative;
+        font-size: 20px;
+        left: -25px;
+        top: -20px;
+
+    }
+
+    .wrapperMes {
+        width: 90%;
+        height: auto;
+        padding: 20px;
+        position: relative;
+    }
+
+
+    .ip_boxMes label{
+        width: 100%;
+        padding-left: 0px;
+        text-align: left;
+        top: -20px;
+    }
+
+    .ip_boxMes input {
+        position: relative;
+        width: 165px;
+        left: 85px;
+        font-size: 12px;
+        height: 18px;
+        top: -2px;
+        
+    }
+
+    #Ysl {
+
+        left: 35px;
+    }
+
+    #branch {
+
+        left: 25px;
+    }
+
+    .ip_boxMeSl {
+
+        position: relative;
+        left: -80px;
+        top: -20px;
+    }
+
+    #moY{    
+        position: relative;
+        left: -15px;
+        top: -2px;
+    }
+
+    #moB {
+        position: relative;
+        left: -5px;
+        top: -2px;
+    }
+
+    #DmS {
+
+        top: -3px;
+        width: 130px;
+    }
+
+    .SBmC {
+        left: -15px;
+        top: -15px;
+        padding-left: 0;
+        text-align: center;
+    }
+
+    .SBmC button {
+        width: 80px;
+        font-size: 15px;
+        height: 20px;
+    }
+
+
+    /* Styling Outing register for mobile*/
+
+
+    #outHD {
+
+        height: 110px;
+        padding: 10px 20px;
+        flex-direction: column;
+        text-align: center;
+        padding-top: 35px;
+        width: 110%;
+        left: 0px;
+    }
+
+
+    .hd {
+        position: relative;
+        font-size: 15px;
+        height: 400px;
+        text-align: center;
+        display: block;
+        padding: 0px;
+        
+    }
+
+    .hd h1 {
+        position: relative;
+        font-size: 25px;
+        left: 30px;
+        top: 0px;
+        width: 250px;
+        padding-left: 0;
+
+    }
+    
+
+    .wrapperDes {
+        position: absolute;
+        top: 120px;
+        width: 90%;
+        height: 500px;
+        padding: 15px;
+    }
+
+    .ip_box{
+
+        position: relative;
+        top: -10px;
+        height: 50px;
+    }
+
+    .ip_box label{
+        position: relative;
+        width: 140px;
+        padding-left: -10px;
+        text-align: left;
+        top: -20px;
+        font-size: 14px;
+        left: -30px;
+    }
+
+    .ip_box input ,select {
+        position: relative;
+        width: 170px;
+        left: 45px;
+        font-size: 12px;
+        height: 18px;
+        top: 5px;
+        
+    }
+
+    .SB button{
+
+        position: relative;
+        left: 0px;
+    }
+
+    /* CSS for myAcc page*/
+
+    .hd {
+        position: relative;
+        font-size: 15px;
+        height: 400px;
+        text-align: center;
+        display: block;
+        padding: 0px;
+        
+    }
+
+    .hd h1 {
+        position: relative;
+        font-size: 25px;
+        left: 30px;
+        top: 0px;
+        width: 250px;
+        padding-left: 0;
+
+    }
+    
+
+    .wrapperAcc {
+        position: absolute;
+        top: 120px;
+        width: 90%;
+        height: 500px;
+        padding: 15px;
+    }
+
+    .ip_box{
+
+        position: relative;
+        top: -10px;
+        height: 50px;
+    }
+
+    .ip_box label{
+        position: relative;
+        width: 140px;
+        padding-left: -10px;
+        text-align: left;
+        top: -20px;
+        font-size: 14px;
+        left: -30px;
+    }
+
+    .ip_box input ,select {
+        position: relative;
+        width: 170px;
+        left: 45px;
+        font-size: 12px;
+        height: 18px;
+        top: 5px;
+        
+    }
+
+    /* CSS for new Pass & new Mail*/
+
+    .wrapperNPM {
+        position: absolute;
+        top: 200px;
+        width: 90%;
+        height: 300px;
+        padding: 15px;
+    }
+
+    #NPMHd {
+        position: relative;
+        font-size: 25px;
+        left: 30px;
+        top: 10px;
+        width: 250px;
+        padding-left: 0;
+
+    }
+
+
+    .ip_boxNPM label{
+        position: relative;
+        width: 140px;
+        padding-left: -10px;
+        text-align: left;
+        top: 8px;
+        font-size: 14px;
+        left: -10px;
+    }
+
+    .ip_boxNPM input {
+        position: relative;
+        width: 160px;
+        left: 145px;
+        font-size: 12px;
+        height: 18px;
+        top: 25px;
+        
+    }
+
+    #COMB {
+
+        position: relative;
+        left: 9px;
+        font-size: 15px;
+    }
+
+    /* Forget frames*/
+
+    .forget {
+        position: absolute;
+        top: 200px;
+        width: 90%;
+        height: 250px;
+        padding: 15px;
+    }
+
+    .forget h1 {
+        position: relative;
+        font-size: 25px;
+        left: 50px;
+        top: 10px;
+        width: 250px;
+        padding-left: 0;
+
+    }
+
+    #rolSel {
+
+        position: relative;
+        top: 30px;
+        left: 65px;
+        font-size: 16px;
+    }
+
+    #role {
+
+        position: relative;
+        top: 29px;
+        left: 80px;
+        height: 15px;
+        width: 70px;
+        font-size: 12px;
+    }
+
+    #frgT {
+
+        position: relative;
+        top: 70px;
+        left: -80px;
+        font-size: 15px;
+    }
+
+    #frgT1 {
+
+        position: relative;
+        top: 60px;
+        left: 40px;
+        font-size: 15px;
+
+    }
+
+    #frgT2 {
+
+        position: relative;
+        top: 60px;
+        left: 80px;
+        font-size: 15px;
+
+    }
+
+    #Frct{
+
+        position: relative;
+        top: 90px;
+        left: 50px;
+        font-size: 12px;
+        padding-left: 5px;
+        height: 18px;
+    }
+
+    #Eotp{
+
+        position: relative;
+        top: 80px;
+        left: 90px;
+        font-size: 12px;
+        padding-left: 5px;
+        height: 18px;
+    }
+
+    #Eotp2 {
+
+        position: relative;
+        top: 100px;
+        left: -50px;
+        font-size: 12px;
+        padding-left: 5px;
+        height: 18px; 
+        width: 100px;  
+    }
+
+    #otp {
+
+        position: relative;
+        top: 120px;
+        left:-95px;
+        font-size: 12px;
+        height: 16px;
+        width: 70px;
+    }
+
+    #otp1 {
+
+        position: relative;
+        top: 120px;
+        left:-15px;
+        font-size: 12px;
+        height: 16px;
+        width: 70px;
+    }
+
+    #otp2  {
+
+        position: relative;
+        top: 120px;
+        left:100px;
+        font-size: 12px;
+        height: 16px;
+        width: 100px;
+    }
+
+
+    /* CSS from here will same for all*/
+
+    footer {
+
+        width: 100%;
+        height: 20px;
+        background-color: rgb(19, 233, 244); 
+        font-size: 20px;
+        position:fixed;
+        bottom: 0; 
+        padding-bottom: 10px;
+        color: black;
+       
+    }
+    
+    .slider-container {
+    
+        overflow: hidden;
+        width: 100%;
+        height: 20px;
+        position: relative;
+        display:flex;
+        padding: 0 6rex;
+        display: flex;
+        
+    }
+    
+    
+    .slidermobile {
+    
+        display:flex;
+        justify-content: flex-start;
+        animation: slide 6s linear infinite;
+        overflow: hidden;
+        width: 100%;   
+        height: 30px;
+        display:flex;
+        
+       
+    }
+    
+    .slider{
+        display: none;
+    }
+
+    #mobSlide{
+    
+        font-size: 15px;
+        display:flex;
+        width: 100%;
+        height: 30px;
+        
+    }
+
+}    
