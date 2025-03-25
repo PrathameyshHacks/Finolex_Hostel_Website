@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account</title>
+    <link rel="stylesheet" href="adAcc.css">
+</head>
+<body>
+    <header>       
+        <b>Welcome to FAMT</b>
+        <div class="mybus">   
+            <a class="st" href="adDash.html">Home</a>
+            <a class="st">AC-Year 2023-24</a>
+            <a>FAMT HOSTEL</a>
+            <a href="adAcc.html">MyAccount</a>
+            <a href="adLog.html" onclick="logout()">Log Out</a>                 
+        </div>
+    </header>
+    <div class="wrapperAcc">
+        <div class="hd">
+            <h1 id="ActHd">My Account</h1>
+            <form id="accountForm">
+                <div class="ip_box">
+                    <input type="text" id="regNo" readonly>
+                    <label>Admin ID</label>
+                </div>
+                <div class="ip_box">
+                    <input type="text" id="email" readonly>
+                    <label>E-mail</label>
+                </div>
+                <div class="ip_box">
+                    <input type="text" id="name" readonly>
+                    <label>Name</label>
+                </div>
+                <div class="ip_box">
+                    <input type="text" id="conNo" readonly>
+                    <label>Contact No</label>
+                </div>
+                <div class="SB">
+                    <button type="button" id="saveBtn" style="display: none;" onclick="saveContact()">Save</button>
+                    <button type="button" id="editBtn" onclick="enableEditing()">Edit</button>
+                </div>
+            </form>
+            <a href="naddPass.html" id="newPass">Change Password</a>
+            <a href="naddMail.html" id="newMail">Change E-mail</a>
+        </div>
+    </div>
+    <footer style="right: 0;position: fixed;">
+        <div class="slider-container">        
+            <div class="slider">
+                <span>a project by team claws... </span>
+                <span>a project by team claws... </span>
+            </div>
+            <div class="slider slider2">
+                <span>a project by team claws... </span>
+                <span>a project by team claws... </span>
+            </div>
+            <div class="slidermobile">
+                <span id="mobSlide">a project by team claws... </span>
+            </div>
+        </div>
+    </footer>  
+
+    <script src="adAcc.js"></script> <!-- Link to the JavaScript file -->
+</body>
+</html>

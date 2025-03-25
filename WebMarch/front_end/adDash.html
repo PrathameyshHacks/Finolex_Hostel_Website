@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+    <header>       
+        <b>Welcome to FAMT</b>
+            <div class="mybus">   
+                <a class="st" href="adDash.html">Home</a>
+                <a class="st">AC-Year 2023-24</a>
+                <a>FAMT HOSTEL</a>
+                <a href="adAcc.html">MyAccount</a>
+                <a href="adLog.html" onclick="logout()">Log Out</a>                 
+            </div>
+    </header>
+    
+        
+    <div class="wrapper">
+        <div class="adFact">
+            <h1>View Entries</h1>
+        </div>
+        <div class="elemt">
+            <form action="viewAcs.html" method="post">
+                <div>
+                    <button type="submit">Hostel residents</button> 
+                </div>
+            </form>   
+        </div>
+        <div class="elemt">
+            <form action="viewOut.html" method="post">
+                <div>
+                    <button type="submit">Hostel Outing Register</button> 
+                </div>
+            </form>   
+        </div>    
+        <div class="elemt">
+            <form action="viewCom.html" method="post">
+                <div>
+                    <button type="submit">Hostel Complain Register</button> 
+                </div>
+            </form>   
+        </div>    
+        <div class="elemt">
+            <form action="viewMes.html" method="post">
+                <div>
+                    <button type="submit">Mess Complain Register</button> 
+                </div>
+            </form>   
+        </div>    
+    </div>
+    
+     
+    <footer>
+        <div class="slider-container">        
+            <div class="slider">
+                <span>a project by team claws... </span>
+                <span>a project by team claws... </span>
+                
+            </div>
+            <div class="slider slider2">
+                <span>a project by team claws... </span>
+                <span>a project by team claws... </span>
+            </div>
+            <div class="slidermobile">
+                <span id="mobSlide">a project by team claws... </span>
+            </div>
+        </div>
+    </footer>  
+    <script>
+        // Log out the user by clearing localStorage and redirecting to the login page
+        function logout() {
+            localStorage.removeItem('token');
+            window.location.href = 'adLog.html';
+        }
+
+        document.addEventListener("DOMContentLoaded", function () {
+            // Retrieve the token from localStorage
+            const token = localStorage.getItem('token');
+            
+            // Check if the token exists
+            if (!token) {
+                alert("You need to log in to view your account details.");
+                window.location.href = "adLog.html"; // Redirect to login page
+                return;
+            }
+        })
+    </script>      
+    </body>
+</html>

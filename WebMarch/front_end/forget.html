@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forget Password</title>
+    <link rel="stylesheet" href="lii.css">
+    <link rel="stylesheet" href="mobEnt.css">
+</head>
+<body>
+    <div class="forget">
+        <h1>Forget Password</h1>
+
+        <form id="forgetPasswordForm">
+            <div class="frg">
+                <label for="role" id="rolSel">Select Role :</label>
+                <select id="role">
+                    <option value="user">User</option>
+                    <option value="admin">Admin</option>
+                </select>
+
+                <label id="frgT">Enter your Email :</label>
+                <input type="text" id="Frct" name="contact" required placeholder="Enter your registered mail">
+                <button type="submit" id="otp">Send OTP</button>
+            </div>
+        </form>
+        
+        <form id="verifyOtpForm" style="display:none;">
+            <label for="otp" id="frgT1">Enter OTP sent to your device :</label>
+            <input type="text" id="Eotp" name="otp" required placeholder="OTP">
+            <button type="submit" id="otp1">Verify OTP</button>
+        </form>
+        
+        <form id="resetPasswordForm" style="display:none;">
+            <label for="newPassword" id="frgT2">Enter New Password :</label>
+            <input type="password" id="Eotp2" name="newPassword" required placeholder="New Password">
+            <button type="submit" id="otp2">Create</button>
+        </form>
+        
+        <p id="status"></p> <!-- For displaying status messages -->
+    </div>
+
+    <script src="forget.js"></script> <!-- Link to the JS file -->
+</body>
+</html>

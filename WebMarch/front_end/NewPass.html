@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change Password</title>
+    <link rel="stylesheet" href="lii.css">
+    <link rel="stylesheet" href="mobEnt.css">
+</head>
+<body>
+    <header>
+        <b>Welcome to FAMT</b>
+        <div class="mybus">
+            <a class="st" href="lii.html">Home</a>
+            <a class="st">AC-Year 2023-24</a>
+            <a>FAMT HOSTEL</a>
+            <a href="MyAcc.html">MyAccount</a>
+            <a href="index.html" onclick="logout()">Log Out</a>
+        </div>
+    </header>
+
+    <div class="wrapperNPM">
+        <div class="hd">
+            <h1 id="NPMHd">Change Password</h1>
+            <form action="#">
+                <div class="ip_boxNPM">
+                    <input type="text" name="user" placeholder="T-22-0144" required>
+                    <label>Regs No</label>
+                </div>
+                <div class="ip_boxNPM">
+                    <input type="password" required>
+                    <label>Enter your Password</label>
+                </div>
+                <div class="ip_boxNPM">
+                    <input type="password" name="nwpass" required>
+                    <label>Enter New Password</label>
+                </div>
+                <div class="ComPass">
+                    <button type="submit" id="COMB">Confirm</button>
+                </div>
+            </form>
+            <div id="status"></div> <!-- To display status messages -->
+        </div>
+    </div>
+
+    <footer style="right: 0;position: fixed;">
+        <div class="slider-container">
+            <div class="slider">
+                <span>a project by team claws... </span>
+                <span>a project by team claws... </span>
+            </div>
+            <div class="slider slider2">
+                <span>a project by team claws... </span>
+                <span>a project by team claws... </span>
+            </div>
+            <div class="slidermobile">
+                <span id="mobSlide">a project by team claws... </span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="nPas.js"></script>
+</body>
+</html>

@@ -1,0 +1,220 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+
+    position: relative;
+    width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+    height: 1100px;
+    margin-top: 70px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-top: 0px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+    height: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"] {
+    width: 95%;
+    padding: 10px;    
+    height: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-top: 5px;
+}
+
+.password-requirements {
+    
+    font-size: 0.9em;
+    color: #888;
+    margin-top: 7px;
+    list-style-type: disc; /* Use disc bullets */
+    padding-left: 10px; /* Indent the list */
+
+    margin-left: 220px;
+    width: fit-content;
+    padding: 10px;
+    line-height: 1.5;
+    height: fit-content;
+    
+}
+
+button {
+    width: 580px;
+    height: 29px;
+    background-color: #09b5be;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 0px;
+    
+    font-size: 18px;
+    margin-left: 10px;
+    margin-bottom: 30px;
+    
+
+}
+
+button:hover {
+    background-color: #00cccc;
+}
+
+#selectBuild {
+
+    position: relative;
+    left: 80px;
+    bottom: 18px;
+    width: 100px;
+    
+}
+
+
+#selYear {
+
+    position: relative;
+    left: 100px;
+    bottom: 18px;
+    width: 100px;
+    
+}
+
+
+#dept {
+
+    position: relative;
+    left: 100px;
+    bottom: 18px;
+    width: 100px;
+    
+}
+
+
+#fl {
+
+    position: relative;
+    bottom: 12px;
+}
+
+#flat {
+
+    position: relative;
+    bottom: 10px;
+}
+
+#dojLL {
+
+    position: relative;
+    bottom: 9px;
+}
+
+#doj {
+
+    position: relative;
+    left: 125px;
+    bottom: 27px;
+}
+
+#passLL {
+
+    position: relative;
+    bottom: 20px;
+}
+
+#password {
+
+    position: relative;
+    bottom: 17px;
+}
+
+
+@media screen and (max-width: 600px) {
+    body {
+        font-size: 16px;
+    }
+
+    .container {
+        width: 90%;
+        margin: 20px auto;
+        padding: 15px;
+        height: auto; /* Adjust height dynamically */
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="password"] {
+        width: 300px;
+        padding: 12px;
+        height: 1px;
+    }
+
+    .password-requirements {
+        margin-left: 0;
+        width: 100%;
+        padding: 20px;
+        font-size: 14px;
+    }
+
+    #password {
+
+        top: 5px;
+    }
+
+    button {
+        width: 100%;
+        height: 40px;
+        font-size: 16px;
+        margin-left: 0;
+    }
+
+    #selectBuild,
+    #selYear,
+    #dept,
+    #doj {
+        position: static;
+        width: 300px;
+        margin-top: 10px;
+        height: 25px;
+    }
+
+    label {
+        height: auto;
+    }
+
+    #fl,
+    #flat,
+    #dojLL,
+    #passLL {
+        position: static;
+    }
+}

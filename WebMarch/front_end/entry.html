@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Previous Entries</title>
+    <link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+    <header>       
+        <b>Welcome to FAMT</b>
+            <div class="mybus">   
+                <a class="st" href="lii.html">Home</a>
+                <a class="st">AC-Year 2023-24</a>
+                <a>FAMT HOSTEL</a>
+                <a href="MyAcc.html">MyAccount</a>
+                <a href="index.html" onclick="logout()">Log Out</a>                 
+            </div>
+    </header>        
+    <div class="wrapperEnt">
+        <div class="factEnt" id="Pent">
+            <h1>Previous Entries</h1>
+        </div>
+        <div class="elemt">
+            <form action="outData.html" method="post">
+                <div>
+                    <button type="submit">View Outing Entries</button> 
+                </div>
+            </form>   
+        </div>    
+        <div class="elemt">
+            <form action="comData.html" method="post">
+                <div>
+                    <button type="submit">View Hostel Complains</button> 
+                </div>
+            </form>   
+        </div>    
+        <div class="elemt">
+            <form action="messData.html" method="post">
+                <div>
+                    <button type="submit">View Mess Complains</button> 
+                </div>
+            </form>   
+        </div>
+    </div>  
+    <footer>
+        <div class="slider-container">        
+            <div class="slider">
+                <span>a project by team claws... </span>
+                <span>a project by team claws... </span>
+                
+            </div>
+            <div class="slider slider2">
+                <span>a project by team claws... </span>
+                <span>a project by team claws... </span>
+            </div>
+            <div class="slidermobile">
+                <span id="mobSlide">a project by team claws... </span>
+            </div>
+        </div>
+    </footer>    
+    <script>
+        // Log out the user by clearing localStorage and redirecting to the login page
+        function logout() {
+            localStorage.removeItem('token');
+            window.location.href = 'index.html';
+        }
+
+        document.addEventListener("DOMContentLoaded", function () {
+            // Retrieve the token from localStorage
+            const token = localStorage.getItem('token');
+            
+            // Check if the token exists
+            if (!token) {
+                alert("You need to log in to view your account details.");
+                window.location.href = "index.html"; // Redirect to login page
+                return;
+            }
+        })
+    </script>    
+</body>
+</html>
