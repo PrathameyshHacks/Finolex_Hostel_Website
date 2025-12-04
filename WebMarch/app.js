@@ -15,27 +15,27 @@ const Admin = require('./models/admin');
 
 
 const app = express();
-const port = 3000;
+const port = PORT;
 
 // Database URI
-const dbUri = "mongodb+srv://t220144:3sGgBipqtoFF42f4@cluster0.ze2f5.mongodb.net/User?retryWrites=true&w=majority";
+const dbUri = DATABASE_URL;
 
 // Email transporter setup
 const transporter = nodemailer.createTransport({
   service: 'Gmail',
   auth: {
-    user: 't220144@famt.ac.in',
-    pass: 'swyo smuz odjr auhx',
+    user: EMAIL_USER,
+    pass: EMAIL_PASSWORD,
   },
 });
 
 // JWT secret key
-const jwtSecret = 'SuperSecretKey123!@#';
+const jwtSecret = JWT_SECRET;
 
 
 // All mails
 // List of admin emails
-const adminEmails = ["prathamesharlekar@gmail.com"]; // Add more admin emails if needed
+const adminEmails = [EMAIL_USER]; // Add more admin emails if needed
 
 // Password validation function
 function validatePassword(password) {
@@ -339,7 +339,7 @@ app.post('/change-email', async (req, res) => {
 
       // Send confirmation email to new email
       const mailOptions = {
-          from: 't220144@famt.ac.in', // Your email
+          from: EMAIL_USER, // Your email
           to: newEmail, // Send email to new email
           subject: 'Email Changed Successfully',
           text: `Hello ${user.name},\n\nYour email has been successfully changed to ${newEmail}. If you did not request this change, please contact support immediately.\n\nBest regards,\nFAMT Hostel`,
@@ -548,7 +548,7 @@ async function sendOutingEmail(user, outingData) {
 
     // Email options
     const mailOptions = {
-        from: "t220144@famt.ac.in",
+        from: EMAIL_USER,
         to: [...adminEmails, parentEmail], // Reused global adminEmails
         subject: "New Outing Request Submitted",
         html: emailBody,
@@ -600,7 +600,7 @@ app.post('/complaints', authenticateUser, async (req, res) => {
 
         // Email options
         const mailOptions = {
-            from: "t220144@famt.ac.in",
+            from: EMAIL_USER,
             to: adminEmails.join(","), // Send to all admins
             subject: "New Hostel Complaint Submitted",
             html: emailBody,
@@ -640,7 +640,7 @@ app.post('/messComplaints', async (req, res) => {
         const savedMessComplaint = await newMessComplaint.save();
 
         // Mess contractor email
-        const messContractorEmail = "t220256@famt.ac.in"; // Replace with actual email
+        const messContractorEmail = EMAIL_USER; // Replace with actual email
 
         // Prepare email content
         const emailBody = `
@@ -655,7 +655,7 @@ app.post('/messComplaints', async (req, res) => {
 
         // Email options
         const mailOptions = {
-            from: "t220144@famt.ac.in",
+            from: EMAIL_USER,
             to: [...adminEmails, messContractorEmail].join(","), // Send to all admins & mess contractor
             subject: "New Mess Complaint Submitted",
             html: emailBody,
@@ -762,7 +762,7 @@ async function sendInTimeUpdateEmail(user, outing) {
     `;
 
     const mailOptions = {
-        from: "t220144@famt.ac.in",
+        from: EMAIL_USER,
         to: [...adminEmails, parentEmail],
         subject: subject,
         html: emailBody,
@@ -848,7 +848,7 @@ app.post('/adSign', async (req, res) => {
 
     // Send a welcome email
     const mailOptions = {
-      from: 't220144@famt.ac.in',
+      from: EMAIL_USER,
       to: email,
       subject: 'Admin Registration ',
       text: `Hello ${name},\n\nCongratulations for posted as Admin at FAMT hostel ! Your registration number is ${regNo}.\n\nBest regards,\nFAMT Hostel`,
@@ -1154,7 +1154,7 @@ app.post('/admin/change-email', async (req, res) => {
 
       // Send confirmation email to the new email
       const mailOptions = {
-          from: 't220144@famt.ac.in', // Your email
+          from: EMAIL_USER, // Your email
           to: newEmail, // Send email to the new email
           subject: 'Admin Email Changed Successfully',
           text: `Hello ${admin.name},\n\nYour email has been successfully changed to ${newEmail}. If you did not request this change, please contact support immediately.\n\nBest regards,\nFAMT Hostel`,
@@ -1386,7 +1386,7 @@ async function sendRemarkUpdateEmail(user, outing, remark) {
 
     // Email options
     const mailOptions = {
-        from: "t220144@famt.ac.in",
+        from: EMAIL_USER,
         to: [user.email, user.parEmail], // Sending to both user & parents
         subject: subject,
         html: emailBody,
@@ -1430,3 +1430,4 @@ app.listen(port, () => {
 
 
 });
+
